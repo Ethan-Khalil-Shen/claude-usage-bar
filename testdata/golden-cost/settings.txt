@@ -1,0 +1,2 @@
+now=2026-11-07T01:00:00Z
+timeZone=Europe/London
