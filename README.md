@@ -8,7 +8,7 @@
   <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue">
 </p>
 
-> [TODO: add screenshot] — menu bar item, drop-down menu and the floating window-usage panel.
+> Screenshots coming soon — menu bar item, drop-down menu and the floating window-usage panel.
 
 **Claude Usage Bar** is a native macOS menu bar app, written in Swift, that shows three things at a glance:
 
